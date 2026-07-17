@@ -6,7 +6,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="AngleSharp" Version="0.14.0-alpha-787" />
+      <PackageReference Include="AngleSharp" Version="1.5.0" />
       <PackageReference Include="Discord.Net" Version="2.3.0-dev-20201028.4" />
       <PackageReference Include="dotenv.net" Version="1.0.6" />
       <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="3.1.0-preview1.19506.2" />
